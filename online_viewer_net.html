@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawan Trading Company - Wholesale Tea</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .text-shadow-custom {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .bg-tea-leaf {
+            background-image: url('https://placehold.co/1200x600/215e44/e0f0e0?text=Pawan+Trading+Company');
+            background-size: cover;
+            background-position: center;
+        }
+        .blurry-overlay {
+            backdrop-filter: blur(2px);
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        .btn-primary {
+            @apply bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg transition duration-300 transform hover:scale-105;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <!-- Logo with Image -->
+            <a href="#" class="flex items-center space-x-3 text-green-800 transition-colors duration-300 hover:text-green-900">
+                <img src="https://placehold.co/150x150/f0f0e8/215e44?text=Pawan+Trading+Co.+Logo" alt="Pawan Trading Company Logo" class="h-10 w-10">
+                <span class="text-2xl font-bold">Pawan Trading Co.</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#about" class="text-gray-600 hover:text-green-700 transition duration-300">About Us</a>
+                <a href="#products" class="text-gray-600 hover:text-green-700 transition duration-300">Products</a>
+                <a href="#contact" class="text-gray-600 hover:text-green-700 transition duration-300">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-green-500">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#about" class="block py-3 px-4 text-center text-lg font-medium text-gray-700 hover:bg-gray-100">About Us</a>
+            <a href="#products" class="block py-3 px-4 text-center text-lg font-medium text-gray-700 hover:bg-gray-100">Products</a>
+            <a href="#contact" class="block py-3 px-4 text-center text-lg font-medium text-gray-700 hover:bg-gray-100">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="bg-tea-leaf bg-cover bg-center h-[500px] flex items-center justify-center text-white relative">
+        <div class="blurry-overlay absolute inset-0"></div>
+        <div class="relative text-center p-6 rounded-xl">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-4 text-shadow-custom leading-tight">Your Partner in Wholesale Tea</h2>
+            <p class="text-xl md:text-2xl font-medium mb-8 text-shadow-custom">Sourcing the finest teas for businesses worldwide.</p>
+            <a href="#contact" class="btn-primary">Get a Quote</a>
+        </div>
+    </main>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-green-800">About Our Company</h2>
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 p-6 bg-white rounded-2xl shadow-xl transition-transform transform hover:scale-105">
+                    <p class="text-gray-700 mb-6 leading-relaxed">Pawan Trading Company is a premier wholesale tea supplier dedicated to providing high-quality tea leaves to businesses. With a legacy of excellence, we specialize in sourcing and distributing a wide range of teas, from the classic Assam and Darjeeling to unique herbal blends.</p>
+                    <p class="text-gray-700 leading-relaxed">Our commitment to quality, fair trade practices, and customer satisfaction sets us apart. We work directly with growers to ensure every batch of tea is fresh, authentic, and meets the highest standards. Partner with us to elevate your brand with the finest teas from around the world.</p>
+                </div>
+                <div class="md:w-1/2 rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://placehold.co/600x400/d4edda/000000?text=Tea+Fields" alt="Tea Fields" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-green-800">Our Tea Selection</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x300/c7d3c5/000000?text=Assam+Tea" alt="Assam Tea" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-green-700">Assam Black Tea</h3>
+                        <p class="text-gray-600 mb-4">Known for its malty flavor and strong, brisk character. Perfect for robust blends and morning cups.</p>
+                        <a href="#contact" class="text-green-600 hover:text-green-800 font-bold">Inquire &rarr;</a>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x300/a3c1a3/000000?text=Darjeeling+Tea" alt="Darjeeling Tea" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-green-700">Darjeeling Tea</h3>
+                        <p class="text-gray-600 mb-4">The "Champagne of Teas" with a delicate aroma and light, floral taste. A premium offering for discerning clients.</p>
+                        <a href="#contact" class="text-green-600 hover:text-green-800 font-bold">Inquire &rarr;</a>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x300/8c9e8c/000000?text=Green+Tea" alt="Green Tea" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-green-700">Organic Green Tea</h3>
+                        <p class="text-gray-600 mb-4">Sourced from pristine farms, offering a fresh, grassy flavor and rich in antioxidants.</p>
+                        <a href="#contact" class="text-green-600 hover:text-green-800 font-bold">Inquire &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-green-400">Get in Touch</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-10">
+                <div class="md:w-1/2 p-6 bg-gray-800 rounded-2xl shadow-xl">
+                    <p class="text-lg mb-4 text-center">Ready to source the best tea for your business? Fill out the form below to get a custom quote and discuss your needs.</p>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Your Name</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 rounded-lg text-gray-900 border border-gray-600 focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 rounded-lg text-gray-900 border border-gray-600 focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="company" class="block text-sm font-medium text-gray-300 mb-1">Company Name</label>
+                            <input type="text" id="company" name="company" class="w-full p-3 rounded-lg text-gray-900 border border-gray-600 focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Message / Inquiry</label>
+                            <textarea id="message" name="message" rows="4" class="w-full p-3 rounded-lg text-gray-900 border border-gray-600 focus:ring-green-500 focus:border-green-500"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-400 py-6 text-center">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 Pawan Trading Company. All rights reserved.</p>
+            <p class="text-sm mt-2">Mall Godown Road, Kaithal, Haryana, India</p>
+            <p class="text-sm">Contact number: 9416365905</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+            } else {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
